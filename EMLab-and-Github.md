@@ -1,6 +1,6 @@
 ## Introduction
 
-This document describes the workflow of the EMLab power generation model and github.
+This document describes the workflow of the EMLab power generation model and github. For more information on github: http://git-scm.com/book
 
 ## Structure
 Github works with repositories, branches and tags. Our central *repository* is called EMLab, which is located here: https://github.com/EMLab/emlab. Each contributor is a user on Github and has/creates its own repositories for the projects they work on. That's how users typically work on their own repositories and commit finished code parts to the main repository. This keeps the process and result clean.
@@ -31,5 +31,4 @@ There are also tags, that are bookmarks for particular revisions used, for insta
 * Merge new changes from the EMLab/develop branch into your develop branch. 
 * Work in the develop branch on your private repository until you have a working, tested version. 
 * Place a pull request to the EMlab/develop branch
-
 
