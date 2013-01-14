@@ -32,3 +32,8 @@ There are also tags, that are bookmarks for particular revisions used, for insta
 * Work in the develop branch on your private repository until you have a working, tested version. 
 * Place a pull request to the EMlab/develop branch
 
+## Using github in SpringSource
+
+We develop the model in SpringSource (http://www.springsource.org/sts), which is a version of eclipse, bundled with plugins. The whole process described above can be executed within SpringSource.
+
+TODO: describe the commands in SpringSource.
