@@ -50,10 +50,12 @@ We develop the model in SpringSource (http://www.springsource.org/sts), which is
 1. Set-up an initial clone as described in the steps of *Getting started*
 2. Open SpringSource, open the Dashboard
 3. Choose Window → Preferences → Team → Git → Configuration to adapt your git settings (more detailed description can be found [here](http://www.vogella.com/articles/EGit/article.html#egitconfiguration)). Set your name equal to your Github user name and the email address to the address used on Github.
-4. Choose from the menu Project → Properties. Search for Code Templates. Enable "Project specific settings." Import and choose the file codetemplates.xml in the emlab-generation/emlab-generation folder. Edit "Types" so that instead of `author ${user}`, you use your Github user account, or your real name.
 4. Right-click in the package explore -> Import -> Maven -> Existing Maven projects.
 5. Choose YourPath/emlab-generation/emlab-generation as a root folder, the pom.xml should be automatically found.
 5. Right click on emlab-generation->Team->Share Project . Choose git, and finish the dialogue windows.
-7. Right click on the top node in the package explorer(emlab-generation)-> Properties . Inside the dialogue choose the tab Libraries. Choose JRE and click on edit. Click on alternate JRE and choose java-7-oracle
-8. Click on Order and Export. Move Maven Dependencies above the JRE Systems Library.
+7. Choose Project -> Properties from the menu bar 
+    * Choose Java Build path from the left column: Inside the dialogue choose the tab Libraries. Choose JRE and click on edit. Click on alternate JRE and choose java-7-oracle
+    * Click on Order and Export tab. Move Maven Dependencies above the JRE Systems Library.
+    * In the left column search for Code Templates. Choose from the menu Project → Properties.Enable "Project specific settings." Import and choose the file codetemplates.xml in the emlab-generation/emlab-generation folder. Edit "Types" so that instead of author ${user}, you use your Github user account, or your real name. Check the box "Automatically add comments ..." on the bottom of the dialogue
+    * In the left column search for "Save Actions". Enable "Project specific settings." Enable the check boxes "Perform the selected actions on save", "Format source code", "Format all lines", "Organize imports."
 9. Go into the src/test/java folder right click on a test class -> Run As -> JUnit test. If the test doesn't fail, the setup of STS should be complete.
