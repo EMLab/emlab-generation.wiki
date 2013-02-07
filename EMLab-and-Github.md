@@ -18,8 +18,16 @@ There are also tags, that are bookmarks for particular revisions used, for insta
 ## Basic workflow
 
 ### General / start working
-* Make a private account on Github.
-* Fork from the main repository in your own private repository
+1. Make a private account on Github.
+2. Fork from the main repository in your own private repository, by clicking on Fork in the right hand top corner.
+3. Clone to your own computer by running 
+`git clone --recursive https://github.com/YourAccount/emlab-generation.git`
+The recursive automatically downloads the included AgentSpring submodule. In case this fails and your AgentSpring directory is empty, run: `git submodule init` and than `git submodule update`
+4. Enter the emlab-generation folder (e.g. `cd ~/emlab-generation`).
+5. Add the original EMLab repository as a second remote
+`git remote add EMLab https://github.com/EMLab/emlab-generation.git`
+6. Run `mvn clean install`
+7. If you are running Linux adapt the bash script configurations file, by running `cp TEMPLATE_emlabConfig.cfg emlabConfig.cfg` in the shellscripts folder, and than adapting emlabConfig.cfg to your system.
 
 ### For new features
 * Create a new branch called feature/YOURFEATURE from the EMLab/develop branch
@@ -34,6 +42,15 @@ There are also tags, that are bookmarks for particular revisions used, for insta
 
 ## Using github in SpringSource
 
-We develop the model in SpringSource (http://www.springsource.org/sts), which is a version of eclipse, bundled with plugins. The whole process described above can be executed within SpringSource.
+We develop the model in SpringSource (http://www.springsource.org/sts), which is a version of eclipse, bundled with plugins. The whole process described above can be executed within SpringSource. Following you can find an initial set-up description:
 
-TODO: describe the commands in SpringSource.
+### Initial set-up
+1. Set-up an initial clone as described above in steps 1.-3. of the general workflow.
+2. Open SpringSource, open the Dashboard
+3. Choose Window → Preferences → Team → Git → Configuration to adapt your git settings (more detailed description can be found [here](http://www.vogella.com/articles/EGit/article.html#egitconfiguration). Set your name equal to your Github user name and the email address to the address used on Github.
+4. Right-click in the package explore -> Import -> Maven -> Existing Maven projects.
+5. Choose YourPath/emlab-generation/emlab-generation as a root folder, the pom.xml should be automatically found.
+5. Right click on emlab-generation->Team->Share Project . Choose git, and finish the dialogue windows.
+7. Right click on the top node in the package explorer(emlab-generation)-> Properties . Inside the dialogue choose the tab Libraries. Choose JRE and click on edit. Click on alternate JRE and choose java-7-oracle
+8. Click on Order and Export. Move Maven Dependencies above the JRE Systems Library.
+9. Go into the src/test/java folder right click on a test class -> Run As -> JUnit test. If the test doesn't fail, the setup of STS should be complete.
