@@ -47,7 +47,7 @@ The recursive automatically downloads the included AgentSpring submodule. In cas
 We develop the model in SpringSource (http://www.springsource.org/sts), which is a version of Eclipse, bundled with plug-ins. The whole process described above can be executed within SpringSource. Following you can find an initial set-up description:
 
 ### Initial set-up
-1. Set-up an initial clone as described above in steps 1.-3. of Getting started
+1. Set-up an initial clone as described in the steps of *Getting started*
 2. Open SpringSource, open the Dashboard
 3. Choose Window → Preferences → Team → Git → Configuration to adapt your git settings (more detailed description can be found [here](http://www.vogella.com/articles/EGit/article.html#egitconfiguration). Set your name equal to your Github user name and the email address to the address used on Github.
 4. Right-click in the package explore -> Import -> Maven -> Existing Maven projects.
