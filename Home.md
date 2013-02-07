@@ -14,4 +14,4 @@ Supported by:
 Please contact Emile Chappin (e.j.l.chappin@tudelft.nl) or Jörn C. Richstein (j.c.richstein@tudelft.nl) to get involved in this project.
 
 Here you can find information on how we work with github: 
-[EMLab and Github](https://github.com/EMLab/emlab/wiki/EMLab-and-Github)
+[EMLab and Github](https://github.com/EMLab/emlab-generation/wiki/EMLab-and-Github)
