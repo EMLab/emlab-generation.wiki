@@ -15,9 +15,9 @@ There are also tags, that are bookmarks for particular revisions used, for insta
 
 * tag/...
 
-## Basic workflow
+## Getting started & Basic Workflow
 
-### General / start working
+### Getting started
 1. Make a private account on Github.
 2. If you don't have a set-up Git installation, follow the instructions [here](https://help.github.com/articles/set-up-git).
 2. Fork from the main repository in your own private repository, by clicking on Fork in the right hand top corner.
@@ -30,23 +30,24 @@ The recursive automatically downloads the included AgentSpring submodule. In cas
 6. Run `mvn clean install`
 7. If you are running Linux adapt the bash script configurations file, by running `cp TEMPLATE_emlabConfig.cfg emlabConfig.cfg` in the shellscripts folder, and than adapting emlabConfig.cfg to your system.
 
-### For new features
-* Create a new branch called feature/YOURFEATURE from the EMLab/develop branch
+### Adding new features
+* Create a new branch called feature/YOURFEATURE based on the EMLab/develop branch
 * Work in the new branch on your private repository until you have a working, tested version. 
 * Merge new changes from the EMLab/develop branch into your feature branch. Test again whether these changes are compatible.
-* Place a pull request to the EMlab/develop branch
+* Push the branch to your private repository, by checking the branch out (`git co feature/YOURFEATURE`) and pushing it to your personal repository `git push origin feature/YOURFEATURE`
+* Place a pull request to the EMlab/develop branch using Github
 
 ### For small changes
 * Merge new changes from the EMLab/develop branch into your develop branch. 
 * Work in the develop branch on your private repository until you have a working, tested version. 
 * Place a pull request to the EMlab/develop branch
 
-## Using github in SpringSource
+## Using Github in SpringSource
 
-We develop the model in SpringSource (http://www.springsource.org/sts), which is a version of eclipse, bundled with plugins. The whole process described above can be executed within SpringSource. Following you can find an initial set-up description:
+We develop the model in SpringSource (http://www.springsource.org/sts), which is a version of Eclipse, bundled with plug-ins. The whole process described above can be executed within SpringSource. Following you can find an initial set-up description:
 
 ### Initial set-up
-1. Set-up an initial clone as described above in steps 1.-3. of the general workflow.
+1. Set-up an initial clone as described above in steps 1.-3. of Getting started
 2. Open SpringSource, open the Dashboard
 3. Choose Window → Preferences → Team → Git → Configuration to adapt your git settings (more detailed description can be found [here](http://www.vogella.com/articles/EGit/article.html#egitconfiguration). Set your name equal to your Github user name and the email address to the address used on Github.
 4. Right-click in the package explore -> Import -> Maven -> Existing Maven projects.
