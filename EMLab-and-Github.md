@@ -19,6 +19,7 @@ There are also tags, that are bookmarks for particular revisions used, for insta
 
 ### General / start working
 1. Make a private account on Github.
+2. If you don't have a set-up Git installation, follow the instructions (here)[https://help.github.com/articles/set-up-git].
 2. Fork from the main repository in your own private repository, by clicking on Fork in the right hand top corner.
 3. Clone to your own computer by running 
 `git clone --recursive https://github.com/YourAccount/emlab-generation.git`
