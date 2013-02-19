@@ -52,7 +52,7 @@ We develop the model in SpringSource (http://www.springsource.org/sts), which is
 3. Choose Window → Preferences → Team → Git → Configuration to adapt your git settings (more detailed description can be found [here](http://www.vogella.com/articles/EGit/article.html#egitconfiguration)). Set your name equal to your Github user name and the email address to the address used on Github.
 4. Right-click in the package explore -> Import -> Maven -> Existing Maven projects.
 5. Choose YourPath/emlab-generation/emlab-generation as a root folder, the pom.xml should be automatically found.
-5. Right click on emlab-generation->Team->Share Project . Choose git, and finish the dialogue windows.
+5. Right click on emlab-generation->Team->Share Project . Choose git, select the "Use or create repository in the parent folder of the project." and finish.
 7. Choose Project -> Properties from the menu bar 
     * Choose Java Build path from the left column: Inside the dialogue choose the tab Libraries. Choose JRE and click on edit. Click on alternate JRE and choose java-7-oracle
     * Click on Order and Export tab. Move Maven Dependencies above the JRE Systems Library.
