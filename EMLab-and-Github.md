@@ -56,6 +56,12 @@ We develop the model in SpringSource (http://www.springsource.org/sts), which is
 7. Choose Project -> Properties from the menu bar 
     * Choose Java Build path from the left column: Inside the dialogue choose the tab Libraries. Choose JRE and click on edit. Click on alternate JRE and choose java-7-oracle
     * Click on Order and Export tab. Move Maven Dependencies above the JRE Systems Library.
-    * In the left column search for Code Templates. Choose from the menu Project → Properties.Enable "Project specific settings." Import and choose the file codetemplates.xml in the emlab-generation/emlab-generation folder. Edit "Types" so that instead of author ${user}, you use your Github user account, or your real name. Check the box "Automatically add comments ..." on the bottom of the dialogue
     * In the left column search for "Save Actions". Enable "Project specific settings." Enable the check boxes "Perform the selected actions on save", "Format source code", "Format all lines", "Organize imports."
 9. Go into the src/test/java folder right click on a test class -> Run As -> JUnit test. If the test doesn't fail, the setup of STS should be complete.
+
+### Updating the develop branch, and merging updates from develop into your feature branch
+As a reference documentation the EGit user guide is taken: http://wiki.eclipse.org/EGit/User_Guide
+
+1. Fetching changes from the EMLab (or other repository): In the Team menue, choose Remote-> Fetch From. In the upcoming window choose EMLab (or other repository) and click on finish.
+2. For merging, first update your develop branch, by checking it out. Than from the Team menu choose Merge, and choose EMLab/develop (in the remote tracking folder) as the branch you want to merge from.
+3. Repeat the process for your feature branch, by checking it out, and than merge again from EMLab/develop.
