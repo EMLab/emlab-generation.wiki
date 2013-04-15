@@ -15,6 +15,7 @@ However, before starting any jobs the folder headlessScripts, as well as the fil
 
 ## Technical details
 The script files make use of the headless or HPC mode of AgentSpring. In this mode several system arguments can be passed to the simulation to set the output folder, scenario file folder etc. The full statement usually is:
-`java -d64 -server -Xmx3072m -Drun.id=$JOBNAME -DSCENARIO_FOLDER=$SCENARIOPATH -Dresults.path=$LOCALRESULTFOLDER/$JOBNAME -Dscenario.file=$SCENARIO".xml" $QUERYCOMMAND -jar $LOCALJARFILE`.
+`java -d64 -server -Xmx3072m -Drun.id=$JOBNAME -DSCENARIO_FOLDER=$SCENARIOPATH` `-Dresults.path=$LOCALRESULTFOLDER/$JOBNAME -Dscenario.file=$SCENARIO".xml"` 
+`$QUERYCOMMAND -jar $LOCALJARFILE`.
 
 The flags `-Xmx3072m' sets the java heap size that the simulation is allowed to use, and might need to be adjusted to the system configuration.
