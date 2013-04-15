@@ -7,3 +7,9 @@ The necessary scripts to do so, can be found in the folder `shellscripts/headles
 The scripts to run EMLab locally are `localHeadlessSingle.sh`, to run a single run of EMLab and `localHeadlessArray.sh` to run a range of scenarios. `localHeadlessSingle.sh` can be called with `localHeadlessSingle.sh YOURJOBNAME SCENARIONAME (QUERYFILE)` where YOURJOBNAME is an arbitrary name, SCENARIONAME the scenario file name **without** the .xml file ending and QUERYFILE an optional parameter that can be passed to change the query file, which determines which queries are saved at the end of each tick.
 
 `localHeadlessArray.sh` is run similarly with `localHeadlessSingle.sh YOURJOBNAME SCENARIONAME START END (QUERYFILE)`. START and END should be numbers and define the set of scenarios that are run, if these scenario files follow the naming start SCENARIONAME-START.xml to SCENARIONAME-END.xml (e.g. scenarioA-ToyModel-0.xml, scenarioA-ToyModel-1.xml, scenarioA-ToyModel-2.xml, ...).
+
+## Running HPC on a TORQUE cluster
+The other scripts in the headless are folder are for running and maintaining jobs on a HPC (that uses TORQUE as a job manager, also see http://www.clusterresources.com/torquedocs21/). The most important of these scripts are `hpcArrayRun.sh JOBNAME SCENARIOFILE(incl. xml-ending) NUMBEROFRUNS` and `scenarioRuns.sh JOBNAME SCENARIO(excl. xml-ending) NUMBERROFRUNSPERSCENARIO START END`. NUMBEROFRUNS and NUMBERROFRUNSPERSCENARIO define the number of repetitions for each scenario file that is run, in case that the simulation itself contains stochastic elements.
+
+However, before starting any jobs the folder headlessScripts, as well as the file `epilogueHpc.sh` should have the correct permissions set, which can be done with `chmod go+x FOLDER/FILE`. For the correct functioning of all scripts, the filled out `scriptConfigurations.cfg` needs to be present on the HPC.
+
