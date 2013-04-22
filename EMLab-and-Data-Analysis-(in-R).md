@@ -31,3 +31,9 @@ However, more complicated queries can be formulated without the Query_Object fie
       inGJ = price[0] / density;
       result.add([v.name,inGJ]);}
       return result",
+
+Finally, simple queries with only one return value can be used by not returning a `[[Key1, Value1],[Key2, Value2],[Key3,Value3],...]`, but simply a single `Value`:
+
+    "CO2Emissions_inTonpA", "", "plants = g.idx('__types__')[`[className:'emlab.gen.domain.technology.PowerPlant']`].filter{((it.constructionStartTime + it.actualPermittime + it.actualLeadtime) <= tick) && (it.dismantleTime > tick)};
+    emissions = plants.collect{f.calculateCO2Emissions(it, tick)}.sum();
+    return emissions;",
