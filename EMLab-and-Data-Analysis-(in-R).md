@@ -11,7 +11,7 @@ Where table queries need to be signified by a preceding 'TABLE_' in the Query_Na
 ## Simple Queries
 There are two types of simple Queries: those with multiple values per query, and those with a single value. Those with multiple values have a result format of:
 
-    [[Key1, Value1],[Key2, Value2],[Key3,Value3],...]
+    [`[Key1, Value1],[Key2, Value2],[Key3,Value3],...]
 
 And can easily be formulated with the help of the Query_Object fields. And example of a query of power plant plant capacities is given to demonstrate the principle:
 
@@ -32,8 +32,26 @@ However, more complicated queries can be formulated without the Query_Object fie
       result.add([v.name,inGJ]);}
       return result",
 
-Finally, simple queries with only one return value can be used by not returning a `[[Key1, Value1],[Key2, Value2],[Key3,Value3],...]`, but simply a single `Value`:
+Finally, simple queries with only one return value can be used by not returning a `[`[Key1, Value1],[Key2, Value2],[Key3,Value3],...]`, but simply a single `Value`:
 
     "CO2Emissions_inTonpA", "", "plants = g.idx('__types__')[`[className:'emlab.gen.domain.technology.PowerPlant']`].filter{((it.constructionStartTime + it.actualPermittime + it.actualLeadtime) <= tick) && (it.dismantleTime > tick)};
     emissions = plants.collect{f.calculateCO2Emissions(it, tick)}.sum();
     return emissions;",
+
+## Table Queries
+
+Table Queries should give in each time step a table as an result, which has in the first line the column names, and in all following lines the corresponding values for the queried objects. Thus the result should look like
+
+    [`[C1, C2, C3, ...],[Object1ValueForC1,Object1ValueForC2,Object1ValueForC3], [Object2ValueForC1,Object2ValueForC2,Object2ValueForC3],...]
+
+An example queries, which list the Segment Clearing Points of the load duration curve, can thus be formulated as (removing the ` between the square brackets)
+
+    "TABLE_SegmentClearingPoints", "
+    points = g.idx('__types__')[`[className:'emlab.gen.domain.market.electricity.SegmentClearingPoint']].propertyFilter('time', FilterPipe.Filter.EQUAL, tick)
+    finalResult = []
+    for(v in points){
+      finalResult.add([v.tick, v.volume, v.price, v.out('MARKET_POINT').collect{it.name}[0], 
+    v.out('SEGMENT_POINT').collect{it.segmentID}[0], v.out('SEGMENT_POINT').collect{it.lengthInHours}[0]])
+    }
+    return finalResult;
+    ",
