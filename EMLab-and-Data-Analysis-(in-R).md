@@ -40,7 +40,7 @@ Finally, simple queries with only one return value can be used by not returning 
 
 ## Table Queries
 
-Table Queries should give in each time step a table as an result, which has in the first line the column names, and in all following lines the corresponding values for the queried objects. Thus the result should look like
+Table Queries should give in each time step a table as a result, which has in the first line the column names, and in all following lines the corresponding values for the queried objects. Thus the result should look like
 
     [`[C1, C2, C3, ...],[Object1ValueForC1,Object1ValueForC2,Object1ValueForC3], [Object2ValueForC1,Object2ValueForC2,Object2ValueForC3],...]
 
