@@ -10,7 +10,9 @@ Where table queries need to be signified by a preceding 'TABLE_' in the Query_Na
 
 ## Simple Queries
 There are two types of simple Queries: those with multiple values per query, and those with a single value. Those with multiple values have a result format of:
-`[[Key1, Value1],[Key2, Value2],[Key3,Value3],...]`
+
+    [[Key1, Value1],[Key2, Value2],[Key3,Value3],...]
+
 And can easily be formulated with the help of the Query_Object fields. And example of a query of power plant plant capacities is given to demonstrate the principle:
 
     "CapacityinMW", "PowerGeneratingTechnology", "capacity= v.in().filter{(it.dismantleTime > tick) 
@@ -19,4 +21,13 @@ And can easily be formulated with the help of the Query_Object fields. And examp
     if(capacity == null) capacity = 0
     [v.name, capacity]",
 
-However, more complicated queries can be formulated without the Query_Object field, and by manually initiating an empty list, and adding the subresults to the final result:
+However, more complicated queries can be formulated without the Query_Object field, and by manually initiating an empty list, and adding the subresults to the final result (the square brackets around className... need not be seperated by a `, this is only due to the layout problems with Github):
+    
+    "FuelPricesPerGJ", "DecarbonizationModel", "fuels = g.idx('__types__'[`[className:'emlab.gen.domain.technology.Substance']`]`.filter{it.name != 'Electricity' && it.name != 'CO2'}
+    result = []
+    for(v in fuels){
+      price = v.in('SUBSTANCE_MARKET').in('MARKET_POINT').filter{it.time == tick}.collect{it.price};
+      density = v.energyDensity;
+      inGJ = price[0] / density;
+      result.add([v.name,inGJ]);}
+      return result",
