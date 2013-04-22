@@ -56,3 +56,5 @@ An example queries, which list the Segment Clearing Points of the load duration 
     }
     return finalResult;
     ",
+
+# Single Run Analysis
