@@ -62,3 +62,7 @@ An example queries, which list the Segment Clearing Points of the load duration 
 # Single Run Analysis
 To do analysis of single runs of EMLab mainly two scripts exist: The `singleRunAnalysis.R` which contains functions to create figures (and possibly statistics) for single runs of a model, and an example of a Sweave File (`emlab-Report.Rnw` in the subfolder exampleSweaveReport), which can be used to create compiled PDF documents of several analysis figures, either while running and controlling the model live, or using earlier saved run data to create new reports.
 
+`emlab-Report.Rnw` contains three parts: 
+* Function definition of Latex functions (defines how latex elements, such as figures should be created based on function input).
+* Function definitions of R functions, to create new plots based on the data frame that is created during the simulation (in the example file `createReportPdf`) or after the simulation is finished.
+* And the execution of the runSimulation function. When it is operated with two parameters, and starts running the model, creating a report and saving the simulation results to a file `RUNNAME.RData` (given that the model and Agentspring are already waiting to be executed). When the runSimulation function is given the absolute path of an earlier `RUNNAME.RData` a model report is created based on earlier simulation results.
