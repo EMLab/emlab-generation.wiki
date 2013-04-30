@@ -1,4 +1,4 @@
-This page is structured in three parts: How to define the query files for analysis, how to do single run analysis using R, and how to do a batch run analysis.
+This page is structured in three parts: How to define the query files for analysis, how to do single run analysis using R, and how to do a batch run analysis. Before starting the file `rConfig.R` should be created in the rscript folder. For this the `TEMPLATE_rConfig.R` should be filled out (at least with the username, and possibly adjusted to the system configuration. It should be noted that the variable resultFolder should be set to the same folder the variable LOCALRESULTFOLDER in `scriptConfigurationsFile.cfg` of the headless scripts. 
 
 # Query Files
 
@@ -60,3 +60,5 @@ An example queries, which list the Segment Clearing Points of the load duration 
     ",
 
 # Single Run Analysis
+To do analysis of single runs of EMLab mainly two scripts exist: The `singleRunAnalysis.R` which contains functions to create figures (and possibly statistics) for single runs of a model, and an example of a Sweave File (`emlab-Report.Rnw` in the subfolder exampleSweaveReport), which can be used to create compiled PDF documents of several analysis figures, either while running and controlling the model live, or using earlier saved run data to create new reports.
+
