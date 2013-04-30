@@ -64,5 +64,12 @@ To do analysis of single runs of EMLab mainly two scripts exist: The `singleRunA
 
 `emlab-Report.Rnw` contains three parts: 
 * Function definition of Latex functions (defines how latex elements, such as figures should be created based on function input).
-* Function definitions of R functions, to create new plots based on the data frame that is created during the simulation (in the example file `createReportPdf`) or after the simulation is finished.
-* And the execution of the runSimulation function. When it is operated with two parameters, and starts running the model, creating a report and saving the simulation results to a file `RUNNAME.RData` (given that the model and Agentspring are already waiting to be executed). When the runSimulation function is given the absolute path of an earlier `RUNNAME.RData` a model report is created based on earlier simulation results.
+* Function definitions of R functions, to create new plots based on the data frame that is created during the simulation (in the example file `createReportPdf`) or after the simulation is finished. The cat function is used to call the latex functions.
+* The execution of the runSimulation function. When it is operated with two parameters, it starts running the model, creating a report and finally saving the simulation results to a file `RUNNAME.RData` (given that the model and Agentspring are already waiting to be executed, and the correct scenario is selected). When the runSimulation function is given the absolute path of an earlier `RUNNAME.RData` a model report is created based on earlier simulation results.
+
+# Batch Run Analysis
+To read in simulation results of batch runs, functions from the script `AgentSpringHeadlessReader.R` can be used (it relies on python scripts to read the data, or already generated csv tables. In case no Python is installed the slower `AgentSpringHeadlessReaderPureR.R` can be used). The usage of this function makes sure that the dataframe is correctly formatted to be used by the following files.
+
+Functions that can be used to run a batch run analysis by generating statistics and figures are in the file `batchRunAnalysis.R`.
+
+Examples of how to use these files together can be found in the file `exampleBatchAnalysis.R`
