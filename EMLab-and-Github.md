@@ -63,6 +63,6 @@ We develop the model in SpringSource (http://www.springsource.org/sts), which is
 ### Updating the develop branch, and merging updates from develop into your feature branch
 As a reference documentation the EGit user guide is taken: http://wiki.eclipse.org/EGit/User_Guide
 
-1. Fetching changes from the EMLab (or other repository): In the Team menue, choose Remote-> Fetch From. In the upcoming window choose EMLab (or other repository) and click on finish.
+1. Fetching changes from the EMLab (or other repository): In the Team menu, choose Remote-> Fetch From. In the upcoming window choose EMLab (or other repository) and click on finish.
 2. For merging, first update your develop branch, by checking it out. Then from the Team menu choose Merge, and choose EMLab/develop (in the remote tracking folder) as the branch you want to merge from.
 3. Repeat the process for your feature branch, by checking it out, and than merge again from EMLab/develop.
