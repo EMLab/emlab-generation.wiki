@@ -74,6 +74,6 @@ As a reference documentation the EGit user guide is taken: http://wiki.eclipse.o
 
 This section describes briefly the process of pulling a new branch from a repository. 
 
-1. Add the new remote: `git remote add Origin https://github.com/AddressOfTheRemote`
+1. Add the new remote: `git remote add Origin RemoteName`
 2. Fetch the repository from the remote: `git fetch Origin`
 3. Checkout the new branch: `git checkout -b BranchName Origin/BranchName`
