@@ -38,7 +38,10 @@ The recursive automatically downloads the included AgentSpring submodule. In cas
 * Place a pull request to the EMlab/develop branch using Github
 
 ### For small changes
-* Merge new changes from the EMLab/develop branch into your develop branch. 
+* Merge new changes from the EMLab/develop branch into your develop branch.  
+  1. `git checkout develop`
+  2. `git fetch EMLab`
+  3. `git merge EMLab/develop`
 * Work in the develop branch on your private repository until you have a working, tested version. 
 * Place a pull request to the EMlab/develop branch
 
@@ -66,3 +69,11 @@ As a reference documentation the EGit user guide is taken: http://wiki.eclipse.o
 1. Fetching changes from the EMLab (or other repository): In the Team menu, choose Remote-> Fetch From. In the upcoming window choose EMLab (or other repository) and click on finish.
 2. For merging, first update your develop branch, by checking it out. Then from the Team menu choose Merge, and choose EMLab/develop (in the remote tracking folder) as the branch you want to merge from.
 3. Repeat the process for your feature branch, by checking it out, and than merge again from EMLab/develop.
+
+### Creating a new branch from a repository (Linux)
+
+This section describes briefly the process of pulling a new branch from a repository. 
+
+1. Add the new remote: `git remote add **Origin** https://github.com/AddressOfTheRemote`
+2. Fetch the repository from the remote: `git fetch **Origin**`
+3. Checkout the new branch: `git checkout -b BranchName Origin/BranchName`
