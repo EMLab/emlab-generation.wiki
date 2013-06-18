@@ -24,6 +24,7 @@ There are also tags, that are bookmarks for particular revisions used, for insta
 3. Clone to your own computer by running 
 `git clone --recursive https://github.com/YourAccount/emlab-generation.git`
 The recursive automatically downloads the included AgentSpring submodule. In case this fails and your AgentSpring directory is empty, run: `git submodule init` and than `git submodule update`
+We suggest to run this command in the home folder, so that the emlab-generation, including AgentSpring is residing there. 
 4. Enter the emlab-generation folder (e.g. `cd ~/emlab-generation`).
 5. Add the original EMLab repository as a second remote
 `git remote add EMLab https://github.com/EMLab/emlab-generation.git`
