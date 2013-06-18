@@ -1,6 +1,6 @@
 ## Introduction
 
-This document describes the workflow of the EMLab power generation model and github. For more information on github: http://git-scm.com/book
+This document describes the workflow of the EMLab power generation model and github. For more information on github: http://git-scm.com/book. It also described how to setup the software. Afterwards, go to https://github.com/EMLab/emlab-generation/wiki/Running-instructions for running instructions.
 
 ## Structure
 Github works with repositories, branches and tags. Our central *repository* is called EMLab, which is located here: https://github.com/EMLab/emlab. Each contributor is a user on Github and has/creates its own repositories for the projects they work on. That's how users typically work on their own repositories and commit finished code parts to the main repository. This keeps the process and result clean.
@@ -78,3 +78,5 @@ This section describes briefly the process of pulling a new branch from a reposi
 1. Add the new remote: `git remote add Origin RemoteName`
 2. Fetch the repository from the remote: `git fetch Origin`
 3. Checkout the new branch: `git checkout -b BranchName Origin/BranchName`
+
+Now go to https://github.com/EMLab/emlab-generation/wiki/Running-instructions to learn how to run the model.
