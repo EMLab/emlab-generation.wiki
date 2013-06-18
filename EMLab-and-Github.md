@@ -38,11 +38,16 @@ We suggest to run this command in the home folder, so that the emlab-generation,
 * Push the branch to your private repository, by checking the branch out (`git co feature/YOURFEATURE`) and pushing it to your personal repository `git push origin feature/YOURFEATURE`
 * Place a pull request to the EMlab/develop branch using Github
 
-### For small changes
-* Merge new changes from the EMLab/develop branch into your develop branch.  
+### Getting updates from the EMLab (or other) repository
+Merge new changes from the EMLab/develop branch into your develop branch.  
   1. `git checkout develop`
   2. `git fetch EMLab`
   3. `git merge EMLab/develop`
+
+The first step checks out your own develop branch, and thus determines into which branch the new changes are merged (in this way also your development branches can be brought up-to-date). The second step fetches changes from the EMLab repository (see a [full description](http://git-scm.com/book/en/Git-Basics-Working-with-Remotes) on how to work with remote repositories at ). Finally the changes on EMLab/develop are merged into your own develop branch in the third step (basis merging is described [here](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging).
+
+### For small changes
+* Merge new changes from the EMLab/develop branch into your develop branch as described above.
 * Work in the develop branch on your private repository until you have a working, tested version. 
 * Place a pull request to the EMlab/develop branch
 
