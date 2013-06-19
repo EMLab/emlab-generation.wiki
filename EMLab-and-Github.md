@@ -44,11 +44,13 @@ We suggest to run this command in the home folder, so that the emlab-generation,
 
 ### Getting feature branches from other repositories
 
-This section describes briefly the process of pulling a new branch from a repository, which helps you to work with others on a feature, without directly committing it to the main develop branch. The RemoteUrl can be found on the right hand side of the initial emlab-generation starting page.
+This section describes briefly the process of pulling a new branch from another repository, which helps you to work with others on a feature, without directly committing it to the main develop branch. The RemoteUrl can be found on the right hand side of the initial emlab-generation starting page of the person you want to work with (or the main EMLab repository).
 
 1. Add the new remote: `git remote add RemoteNickName RemoteUrl`
 2. Fetch the repository from the remote: `git fetch RemoteNickName`
 3. Checkout the new branch: `git checkout -b BranchName RemoteNickName/BranchName`
+
+Also see the [full description](http://git-scm.com/book/en/Git-Basics-Working-with-Remotes) on how to work with remote repositories).
 
 ### Getting updates from the EMLab (or other) repository
 Merge new changes from the EMLab/develop branch into your develop branch.  
