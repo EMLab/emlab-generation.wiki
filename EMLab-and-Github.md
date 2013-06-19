@@ -18,18 +18,22 @@ There are also tags, that are bookmarks for particular revisions used, for insta
 ## Getting started & Basic Workflow
 
 ### Getting started
+This introduction is based on the command line version of Git, and tailored towards Linux or Mac computers. After the initial installation all Git commands should be executed in the top folder of emlab-generation (the default folder can be reached by typing `cd ~/emlab-generation` in the terminal).
+
 1. Make a private account on Github.
 2. If you don't have a set-up Git installation, follow the instructions [here](https://help.github.com/articles/set-up-git).
 2. Fork from the main repository in your own private repository, by clicking on Fork in the right hand top corner.
-3. Clone to your own computer by running 
+3. Change to the directory you want the emlab-generation folder to be located. On Linux we recommend using the home folder, since in this way all the scripts work out of the box.
+You can change to the home folder by typing `cd ~` in the terminal.
+4. Clone to your own computer by running 
 `git clone --recursive https://github.com/YourAccount/emlab-generation.git`
 The recursive automatically downloads the included AgentSpring submodule. In case this fails and your AgentSpring directory is empty, run: `git submodule init` and than `git submodule update`
 We suggest to run this command in the home folder, so that the emlab-generation, including AgentSpring is residing there. 
-4. Enter the emlab-generation folder (e.g. `cd ~/emlab-generation`).
-5. Add the original EMLab repository as a second remote
+5. Enter the emlab-generation folder (e.g. `cd ~/emlab-generation`).
+6. Add the original EMLab repository as a second remote
 `git remote add EMLab https://github.com/EMLab/emlab-generation.git`
-6. Run `mvn clean install`
-7. If you are running Linux adapt the bash script configurations file, by running `cp TEMPLATE_emlabConfig.cfg emlabConfig.cfg` in the shellscripts folder, and than adapting emlabConfig.cfg to your system.
+7. Run `mvn clean install`
+8. If you are running Linux adapt the bash script configurations file, by running `cp TEMPLATE_emlabConfig.cfg emlabConfig.cfg` in the shellscripts folder, and than adapting emlabConfig.cfg to your system.
 
 ### Adding new features
 * Create a new branch called feature/YOURFEATURE based on the EMLab/develop branch
