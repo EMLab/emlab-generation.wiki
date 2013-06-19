@@ -52,7 +52,7 @@ Merge new changes from the EMLab/develop branch into your develop branch.
   2. `git fetch EMLab`
   3. `git merge EMLab/develop`
 
-The first step checks out your own develop branch, and thus determines into which branch the new changes are merged (in this way also your development branches can be brought up-to-date). The second step fetches changes from the EMLab repository (simply replace 'EMLab' with 'RemoteNickName'. see a [full description](http://git-scm.com/book/en/Git-Basics-Working-with-Remotes) on how to work with remote repositories). Finally the changes on EMLab/develop are merged into your own develop branch in the third step (basis merging is described [here](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging).
+The first step checks out your own develop branch, and thus determines into which branch the new changes are merged (in this way also your development branches can be brought up-to-date). The second step fetches changes from the EMLab repository (simply replace `EMLab` with `RemoteNickName`. see a [full description](http://git-scm.com/book/en/Git-Basics-Working-with-Remotes) on how to work with remote repositories). Finally the changes on EMLab/develop are merged into your own develop branch in the third step (basis merging is described [here](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging).
 
 ### For small changes
 * Merge new changes from the EMLab/develop branch into your develop branch as described above.
