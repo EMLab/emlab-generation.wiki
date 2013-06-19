@@ -38,6 +38,14 @@ We suggest to run this command in the home folder, so that the emlab-generation,
 * Push the branch to your private repository, by checking the branch out (`git co feature/YOURFEATURE`) and pushing it to your personal repository `git push origin feature/YOURFEATURE`
 * Place a pull request to the EMlab/develop branch using Github
 
+### Getting feature branches from other repositories
+
+This section describes briefly the process of pulling a new branch from a repository. The RemoteUrl can be found on the right hand side of the initial emlab-generation starting page.
+
+1. Add the new remote: `git remote add RemoteNickName RemoteUrl`
+2. Fetch the repository from the remote: `git fetch RemoteNickName`
+3. Checkout the new branch: `git checkout -b BranchName RemoteNickName/BranchName`
+
 ### Getting updates from the EMLab (or other) repository
 Merge new changes from the EMLab/develop branch into your develop branch.  
   1. `git checkout develop`
@@ -75,13 +83,5 @@ As a reference documentation the EGit user guide is taken: http://wiki.eclipse.o
 1. Fetching changes from the EMLab (or other repository): In the Team menu, choose Remote-> Fetch From. In the upcoming window choose EMLab (or other repository) and click on finish.
 2. For merging, first update your develop branch, by checking it out. Then from the Team menu choose Merge, and choose EMLab/develop (in the remote tracking folder) as the branch you want to merge from.
 3. Repeat the process for your feature branch, by checking it out, and than merge again from EMLab/develop.
-
-### Creating a new branch from a repository (Linux)
-
-This section describes briefly the process of pulling a new branch from a repository. 
-
-1. Add the new remote: `git remote add Origin RemoteName`
-2. Fetch the repository from the remote: `git fetch Origin`
-3. Checkout the new branch: `git checkout -b BranchName Origin/BranchName`
 
 Now go to https://github.com/EMLab/emlab-generation/wiki/Running-instructions to learn how to run the model.
