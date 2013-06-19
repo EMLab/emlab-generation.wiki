@@ -16,4 +16,4 @@ the following steps are necessary
 `git ci -m "Updated AgentSpring version`
 `git push EMLab develop`
 
-Make sure that all users manually update their develop branches.
+Make sure that if necessary all users manually update their develop branches by running `git submodule update`.
