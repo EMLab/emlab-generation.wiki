@@ -12,7 +12,7 @@ The standard query file used for analysis lies in the emlab-generation subfolder
 _Table queries need to be signified by a preceding `TABLE_` in the Query_Name field._ The QueryObject is optional (will be explained in detail for the SimpleQueries) and the queries need to be written in Gremlin.
 
 ## Simple Queries
-There are two types of simple Queries: those with multiple values per query, and those with a single value. Those with multiple values have a result format of:
+There are two types of simple Queries: those with multiple values per query, and those with a single value. Those with multiple values have a result format (the query needs to formulated without the double squared brackets!) of:
 
     [`[Key1, Value1],[Key2, Value2],[Key3,Value3],...]
 
