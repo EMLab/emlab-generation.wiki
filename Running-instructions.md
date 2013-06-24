@@ -12,7 +12,7 @@ After setting up your machine (see https://github.com/EMLab/emlab-generation/wik
 
 *Running*
 
-1. Start the model (`mvn exec:java`). You should see a warning with the location to work with the model in your browser, which is http://localhost:8080/agentspring-face/ 
+1. Start the model (`cd  ~/emlab-generation/emlab-generation-model` `mvn exec:java`). You should see a warning with the location to work with the model in your browser, which is http://localhost:8080/agentspring-face/ 
 1. Open a second terminal
 1. Run AgentSpring's interface (`cd ~/emlab-generation/AgentSpring/agentspring-face` and `mvn jetty:run`). You only have to do this again after restarting the computer. Leave this terminal running in the background.
 1. Open your browser at http://localhost:8080/agentspring-face/ and have fun!
