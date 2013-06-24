@@ -5,7 +5,12 @@ After setting up your machine (see https://github.com/EMLab/emlab-generation/wik
 *Setup and compile*
 
 1. Open a terminal.
-1. *Optional* For fast runs you can use a ramdisk (`mkdir /tmp/ramdisk` and then `sudo mount -t tmpfs -o size=512M tmpfs /tmp/ramdisk/`) (for Mac: `export MAVEN_OPTS="-d64 -server -Xmx2048m"` and `diskutil erasevolume HFS+ "ramdisk" ``hdiutil attach -nomount ram://1165430`` ` and `ln -s /Volumes/ramdisk /tmp/ramdisk`
+1. *Optional* For fast runs you can use a ramdisk (`mkdir /tmp/ramdisk` and then `sudo mount -t tmpfs -o size=512M tmpfs /tmp/ramdisk/`). For Mac:
+<code>
+export MAVEN_OPTS="-d64 -server -Xmx2048m"
+diskutil erasevolume HFS+ "ramdisk" `hdiutil attach -nomount ram://1165430`
+ln -s /Volumes/ramdisk /tmp/ramdisk
+</code>
 
 1. Go into the emlab-generation folder. We assume the location is in the home folder. (`cd ~/emlab-generation`).
 1. Compile and install AgentSpring (`cd  ~/emlab-generation/AgentSpring` and `mvn clean install`). You only have to do this once.
