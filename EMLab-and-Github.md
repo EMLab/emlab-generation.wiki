@@ -76,7 +76,7 @@ We develop the model in SpringSource (http://www.springsource.org/sts), which is
 2. Open SpringSource, open the Dashboard
 3. Choose Window (or "Spring Tool Suite" on a Mac) → Preferences → Team → Git → Configuration to adapt your git settings (more detailed description can be found [here](http://www.vogella.com/articles/EGit/article.html#egitconfiguration)). Set your name equal to your Github user name and the email address to the address used on Github.
 4. Open the folder that you installed springsource in. Use an editor such as Notepad++ (you should see several lines in the file) to add the file STS.ini. Add a line `-Duser.name=YourGithubUsername` at the end.
-5. Right-click in the package explore -> Import -> Maven -> Existing Maven projects.
+5. Right-click in the package explorer -> Import -> Maven -> Existing Maven projects.
 6. Choose YourPath/emlab-generation/emlab-generation as a root folder, the pom.xml should be automatically found.
 7. Right click on emlab-generation->Team->Share Project . Choose git, select the "Use or create repository in the parent folder of the project." and finish.
 8. Choose Project -> Properties from the menu bar 
