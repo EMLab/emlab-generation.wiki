@@ -22,7 +22,7 @@ This introduction is based on the command line version of Git, and tailored towa
 
 1. Make a private account on Github.
 2. If you don't have a set-up Git installation, follow the instructions [here](https://help.github.com/articles/set-up-git).
-2. Fork from the main repository in your own private repository, by clicking on Fork in the right hand top corner.
+2. Go to https://github.com/EMLab/emlab-generation and fork from the main repository in your own private repository, by clicking on Fork in the right hand top corner.
 3. Change to the directory you want the emlab-generation folder to be located. On Linux we recommend using the home folder, since in this way all the scripts work out of the box.
 You can change to the home folder by typing `cd ~` in the terminal.
 4. Clone to your own computer by running 
