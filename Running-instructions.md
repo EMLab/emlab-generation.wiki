@@ -5,8 +5,8 @@ After setting up your machine (see https://github.com/EMLab/emlab-generation/wik
 *Setup and compile*
 
 1. Open a terminal.
-1. *Optional* For fast runs you can use a ramdisk (`mkdir /tmp/ramdisk` and then `sudo mount -t tmpfs -o size=512M tmpfs /tmp/ramdisk/`). For Mac:
-
+1. *Optional* For fast runs you can use a ramdisk (`mkdir /tmp/ramdisk` and then `sudo mount -t tmpfs -o size=512M tmpfs /tmp/ramdisk/`). 
+For Mac:
 >     export MAVEN_OPTS="-d64 -server -Xmx2048m"
 >     diskutil erasevolume HFS+ "ramdisk" `hdiutil attach -nomount ram://1165430`
 >     ln -s /Volumes/ramdisk /tmp/ramdisk
