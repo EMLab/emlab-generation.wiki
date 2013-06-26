@@ -39,7 +39,7 @@ Essentially, you need to start the same two processes as in the description abov
 *Compile and run the model*
 
 1. Start SpringSource
-1. Right-click on the EMLab-generation project in the project explorer, Run as, Maven build...
+1. Right-click on the EMLab-generation project in the package explorer, Run as, Maven build...
 1. In Goals, type: `clean install exec:java`.
 1. *Optional* once everything runs fine, you can select offline and skip tests to speed up the process. 
 1. *Optional* if you did not make changes to the code, you can omit the goals clean install to speed up the process even further. When doing the maven build, in Goals, type: `exec:java`.
