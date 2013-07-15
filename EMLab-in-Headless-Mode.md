@@ -13,7 +13,7 @@ There could be a configuration of the `localHeadlessSingle.sh` and `localHeadles
 ## Running HPC on a TORQUE cluster
 The other scripts in the headless are folder are for running and maintaining jobs on a HPC (that uses TORQUE as a job manager, also see http://www.clusterresources.com/torquedocs21/). The most important of these scripts are `hpcArrayRun.sh JOBNAME SCENARIOFILE(incl. xml-ending) NUMBEROFRUNS` and `scenarioRuns.sh JOBNAME SCENARIO(excl. xml-ending) NUMBEROFRUNS START END`. NUMBEROFRUNS defines the number of repetitions for each scenario file that is run, in case that the simulation itself contains stochastic elements.
 
-However, before starting any jobs the folder headlessScripts, as well as the file `epilogueHpc.sh` should have the correct permissions set, which can be done with `chmod go+x FOLDER/FILE`. For the correct functioning of all scripts, the filled out `scriptConfigurations.cfg` needs to be present on the HPC.
+However, before starting any jobs the folder headlessScripts, as well as the file `epilogueHpc.sh` should have the correct permissions set, which can be done with `chmod go+x PATHTO/headlessScripts` and `chmod go+x PATHTO/epilogueHpc.sh`. For the correct functioning of all scripts, the filled out `scriptConfigurations.cfg` needs to be present on the HPC.
 
 ## Technical details
 The script files make use of the headless or HPC mode of AgentSpring. In this mode several system arguments can be passed to the simulation to set the output folder, scenario file folder etc. The full statement usually is:
