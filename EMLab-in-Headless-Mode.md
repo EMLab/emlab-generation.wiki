@@ -41,4 +41,4 @@ The flags `-Xmx3072m' sets the java heap size that the simulation is allowed to 
 
 8. The `clearTmpAndVarTmpAllNodes.sh` script can be used for clearing all the nodes.
 
-9. The status of the jobs on the HPC can be checked using `qstat -nt1' command
+9. The status of the jobs on the HPC can be checked using `qstat -nt1` command
