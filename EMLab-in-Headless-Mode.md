@@ -20,3 +20,23 @@ The script files make use of the headless or HPC mode of AgentSpring. In this mo
 `java -d64 -server -Xmx3072m -Drun.id=$JOBNAME -DSCENARIO_FOLDER=$SCENARIOPATH` `-Dresults.path=$LOCALRESULTFOLDER/$JOBNAME -Dscenario.file=$SCENARIO".xml" $QUERYFILEPATH -jar $LOCALJARFILE`.
 
 The flags `-Xmx3072m' sets the java heap size that the simulation is allowed to use, and might need to be adjusted to the system configuration.
+
+## Running instructions for HPC
+
+1. The first step for running EMlab-Generation on the HPC is to update the `scriptConfigurations.cfg` with the correct remote user, server names and file paths. 
+
+2. Run the `copyEmlabDirectory.sh` script to copy the emlab-generation directory to the HPC.
+
+3. On the HPC create the output folder at the location specified in the `scriptConfigurations.cfg`.
+
+3. Run the `copyJARtoHPC.sh` to copy the jar file to the output folder.
+
+4. Set the correct permissions using `chmod go+x *.sh` in the headlessScripts folder.
+
+5. The emlab-generation model can now be run either using `hpcArrayRun.sh RUNNAME JOBNAME SCENARIOFILE(incl. xml-ending) NUMBEROFRUNS WALLTIME (00:00:00 Format)` or `scenarioRuns.sh RUNNAME JOBNAME SCENARIO(excl. xml-ending) NUMBEROFRUNS START END PAUSE WALLTIME (00:00:00 Format)` as required by the user.
+
+6. After completion of the simulation, the results can be transferred back to the local PC using rsync. `rsync -r USER@HPCextension:~/RESULTFOLDERPATH_HPC RESULTFOLDERPATHLOCAL`.
+
+7. Simulations can stopped using the `qdel all` command for stopping all jobs or `qdel JOBID` for stopping specific single jobs.
+
+8. The `clearTmpAndVarTmpAllNodes.sh` script can be used for clearing all the nodes.
