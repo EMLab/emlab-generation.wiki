@@ -25,18 +25,20 @@ The flags `-Xmx3072m' sets the java heap size that the simulation is allowed to 
 
 1. The first step for running EMlab-Generation on the HPC is to update the `scriptConfigurations.cfg` with the correct remote user, server names and file paths. 
 
-2. Run the `copyEmlabDirectory.sh` script to copy the emlab-generation directory to the HPC.
+2. Run the `copyEmlabDirectory.sh` script to copy the emlab-generation directory to the HPC. (NOTE: This command is run locally)
 
 3. On the HPC create the output folder at the location specified in the `scriptConfigurations.cfg`.
 
-3. Run the `copyJARtoHPC.sh` to copy the jar file to the output folder.
+3. Run the `copyJARtoHPC.sh` to copy the jar file to the output folder.  (NOTE: This command is run locally)
 
-4. Set the correct permissions using `chmod go+x *.sh` in the headlessScripts folder.
+4. Set the correct permissions using `chmod go+x *.sh` in the headlessScripts folder on the HPC.
 
-5. The emlab-generation model can now be run either using `hpcArrayRun.sh RUNNAME JOBNAME SCENARIOFILE(incl. xml-ending) NUMBEROFRUNS WALLTIME (00:00:00 Format)` or `scenarioRuns.sh RUNNAME JOBNAME SCENARIO(excl. xml-ending) NUMBEROFRUNS START END PAUSE WALLTIME (00:00:00 Format)` as required by the user.
+5. The emlab-generation model can now be run on the HPC by either using `hpcArrayRun.sh RUNNAME JOBNAME SCENARIOFILE(incl. xml-ending) NUMBEROFRUNS WALLTIME (00:00:00 Format)` or `scenarioRuns.sh RUNNAME JOBNAME SCENARIO(excl. xml-ending) NUMBEROFRUNS START END PAUSE WALLTIME (00:00:00 Format)` as required by the user.
 
-6. After completion of the simulation, the results can be transferred back to the local PC using rsync. `rsync -r USER@HPCextension:RESULTFOLDERPATH_HPC RESULTFOLDERPATHLOCAL`.
+6. After completion of the simulation, the results can be transferred back to the local PC using the rsync command on the HPC. SYNTAX: `rsync -r USER@HPCextension:RESULTFOLDERPATH_HPC RESULTFOLDERPATHLOCAL`.
 
 7. Simulations can stopped using the `qdel all` command for stopping all jobs or `qdel JOBID` for stopping specific single jobs.
 
 8. The `clearTmpAndVarTmpAllNodes.sh` script can be used for clearing all the nodes.
+
+9. The status of the jobs on the HPC can be checked using `qstat -nt1' command
