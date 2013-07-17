@@ -35,7 +35,7 @@ The flags `-Xmx3072m' sets the java heap size that the simulation is allowed to 
 
 5. The emlab-generation model can now be run either using `hpcArrayRun.sh RUNNAME JOBNAME SCENARIOFILE(incl. xml-ending) NUMBEROFRUNS WALLTIME (00:00:00 Format)` or `scenarioRuns.sh RUNNAME JOBNAME SCENARIO(excl. xml-ending) NUMBEROFRUNS START END PAUSE WALLTIME (00:00:00 Format)` as required by the user.
 
-6. After completion of the simulation, the results can be transferred back to the local PC using rsync. `rsync -r USER@HPCextension:~/RESULTFOLDERPATH_HPC RESULTFOLDERPATHLOCAL`.
+6. After completion of the simulation, the results can be transferred back to the local PC using rsync. `rsync -r USER@HPCextension:RESULTFOLDERPATH_HPC RESULTFOLDERPATHLOCAL`.
 
 7. Simulations can stopped using the `qdel all` command for stopping all jobs or `qdel JOBID` for stopping specific single jobs.
 
