@@ -73,3 +73,9 @@ To read in simulation results of batch runs, functions from the script `AgentSpr
 Functions that can be used to run a batch run analysis by generating statistics and figures are in the file `batchRunAnalysis.R`.
 
 Examples of how to use these files together can be found in the file `exampleBatchAnalysis.R`. It is recommended to generate specified analysis files for individual experiments.
+
+#Further reading
+Good pages to start are:
+* http://www.statmethods.net/
+* http://docs.ggplot2.org/current/
+* If your organization has access: http://www.springer.com/statistics/computational+statistics/book/978-0-387-98140-6
