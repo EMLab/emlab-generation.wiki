@@ -79,3 +79,4 @@ Good pages to start are:
 * http://www.statmethods.net/
 * http://docs.ggplot2.org/current/
 * If your organization has access: http://www.springer.com/statistics/computational+statistics/book/978-0-387-98140-6
+* Searching http://www.rseek.org/
