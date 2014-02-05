@@ -33,7 +33,7 @@ The flags `-Xmx3072m' sets the java heap size that the simulation is allowed to 
 
 4. Set the correct permissions using `chmod go+x *.sh` in the headlessScripts folder on the HPC.
 
-5. The emlab-generation model can now be run on the HPC by either using `hpcArrayRun.sh RUNNAME JOBNAME SCENARIOFILE(incl. xml-ending) NUMBEROFRUNS WALLTIME (00:00:00 Format)` or `scenarioRuns.sh RUNNAME JOBNAME SCENARIO(excl. xml-ending) NUMBEROFRUNS START END PAUSE WALLTIME (00:00:00 Format)` as required by the user.
+5. The emlab-generation model can now be run on the HPC by either using `hpcArrayRun.sh RUNNAME JOBNAME SCENARIOFILE(incl. xml-ending) NUMBEROFRUNS WALLTIME (00:00:00 Format)` or `scenarioRuns.sh RUNNAME SCENARIO(excl. xml-ending) NUMBEROFRUNS START END PAUSE WALLTIME (00:00:00 Format)` as required by the user.
 
 6. After completion of the simulation, the results can be transferred back to the local PC using the rsync command on the HPC. SYNTAX: `rsync -r USER@HPCextension:RESULTFOLDERPATH_HPC RESULTFOLDERPATHLOCAL`.
 
