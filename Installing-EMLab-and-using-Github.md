@@ -30,10 +30,11 @@ You can change to the home folder by typing `cd ~` in the terminal.
 The recursive automatically downloads the included AgentSpring submodule. In case this fails and your AgentSpring directory is empty, run: `git submodule init` and than `git submodule update`
 We suggest to run this command in the home folder, so that the emlab-generation, including AgentSpring is residing there. 
 5. Enter the emlab-generation folder (e.g. `cd ~/emlab-generation`).
-6. Add the original EMLab repository as a second remote
-`git remote add EMLab https://github.com/EMLab/emlab-generation.git`
-7. Run `mvn clean install`
-8. If you are running Linux adapt the bash script configurations file, by running `cp TEMPLATE_emlabConfig.cfg emlabConfig.cfg` in the shellscripts folder, and than adapting emlabConfig.cfg to your system.
+6. Add your forked EMLab repository as a remote
+`git remote add EMLab https://github.com/<user-name>/emlab-generation.git`
+7. To keep your fork synced with the upstream repository, type 'git remote add upstream https://github.com/EMLab/emlab-generation.git'
+8. Run `mvn clean install`
+9. If you are running Linux adapt the bash script configurations file, by running `cp TEMPLATE_emlabConfig.cfg emlabConfig.cfg` in the shellscripts folder, and than adapting emlabConfig.cfg to your system.
 
 ### Adding new features
 * Create a new branch called feature/YOURFEATURE based on the EMLab/develop branch
