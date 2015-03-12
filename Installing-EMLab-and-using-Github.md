@@ -32,7 +32,7 @@ We suggest to run this command in the home folder, so that the emlab-generation,
 5. Enter the emlab-generation folder (e.g. `cd ~/emlab-generation`).
 6. Add your forked EMLab repository as a remote
 `git remote add EMLab https://github.com/<user-name>/emlab-generation.git`
-7. To keep your fork synced with the upstream repository, type 'git remote add upstream https://github.com/EMLab/emlab-generation.git'
+7. To keep your fork synced with the upstream repository, type `git remote add upstream https://github.com/EMLab/emlab-generation.git`
 8. Run `mvn clean install`
 9. If you are running Linux adapt the bash script configurations file, by running `cp TEMPLATE_emlabConfig.cfg emlabConfig.cfg` in the shellscripts folder, and than adapting emlabConfig.cfg to your system.
 
