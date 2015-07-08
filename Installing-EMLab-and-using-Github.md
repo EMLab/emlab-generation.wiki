@@ -19,6 +19,7 @@ There are also tags, that are bookmarks for particular revisions used, for insta
 
 ### Installations Required
 The following instructions are to be used on the terminal in Linux. 
+
 1. Install JDK 7 in Ubuntu. Follow instructions at http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html
 2. Install maven, version 2, using the command `sudo apt-get install maven2`
 3. Install STS. Download the appropriate version from https://spring.io/tools/sts/all. Make sure to choose either the 32 bit or the 64 bit version depending on the version of Linux or Ubuntu installed. 
