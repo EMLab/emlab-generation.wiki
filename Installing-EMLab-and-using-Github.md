@@ -22,7 +22,7 @@ The following instructions are to be used on the terminal in Linux.
 
 1. Install JDK 7 in Ubuntu. Follow instructions at http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html
 2. Install maven, version 2, using the command `sudo apt-get install maven2`
-3. Install STS. Download the appropriate version from https://spring.io/tools/sts/all. Make sure to choose either the 32 bit or the 64 bit version depending on the version of Linux or Ubuntu installed. 
+3. Install STS. Download the appropriate version from https://spring.io/tools/sts/all. Make sure to choose either the 32 bit or the 64 bit version depending on the version of Linux or Ubuntu installed. Unzip the downloaded tar.gz file into a foler of your choice, preferably the Home folder. Go into the "release" folder named for example, sts-3.7.0.RELEASE, and double/click on the STS icon. 
 
 ### Getting started with Git
 This introduction is based on the command line version of Git, and tailored towards Linux or Mac computers. After the initial installation all Git commands should be executed in the top folder of emlab-generation (the default folder can be reached by typing `cd ~/emlab-generation` in the terminal).
