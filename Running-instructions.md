@@ -1,5 +1,15 @@
 After setting up your machine (see https://github.com/EMLab/emlab-generation/wiki/EMLab-and-Github), you can run EMLab-generation from within SpringSource or from a terminal. The basics are the same: the model is run using maven. SpringSource helps you to execute the necessary maven commands and view the output in the embedded console. The model is operated through the web browser either way.
 
+### From a terminal (linux, using shellscripts)
+
+1. Open a terminal
+2. Go to the emlab shellscript folder (e.g. cd ~/emlab-generation/shellscripts/)
+3. ONLY ONCE AFTER INSTALLATION: create a "emlabConfig.cfg" file in the shellscripts-folder, based on the TEMPLATE_emlabConfig.cfg file (the file is commented by "#" at the beginning. For standard values if EMLab-Generation is installed in ~/emlab-generation remove these for the last 4 rows).
+4. COMPILING: type "./compileModel.sh" and press enter in the terminal
+5. Once per computer start-up: type "./makeRamdisk.sh" and press enter
+5. RUNNING: type "./startModel.sh" and press enter. Wait until the terminal stops and advises you to open your browser, than open a new terminal (or new terminal tab) ad type "./startAgentSpring.sh" to start Agentspring. Open your browser and go to "http://localhost:8080/agentspring-face/". The model (with ./startMode.sh can be stopped, compiled and restarted, without restarting Agentspring, as long as the process is running that was started using ./startAgentSpring.sh)
+
+
 ### From a terminal:
 
 *Setup and compile*
