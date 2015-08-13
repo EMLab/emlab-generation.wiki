@@ -7,7 +7,7 @@ After setting up your machine (see https://github.com/EMLab/emlab-generation/wik
 3. ONLY ONCE AFTER INSTALLATION: create a "emlabConfig.cfg" file in the shellscripts-folder, based on the TEMPLATE_emlabConfig.cfg file (the file is commented by "#" at the beginning. For standard values if EMLab-Generation is installed in ~/emlab-generation remove these for the last 4 rows).
 4. COMPILING: type "./compileModel.sh" and press enter in the terminal
 5. Once per computer start-up: type "./makeRamdisk.sh" and press enter
-5. RUNNING: type "./startModel.sh" and press enter. Wait until the terminal stops and advises you to open your browser, than open a new terminal (or new terminal tab) and type "./startAgentSpring.sh" to start Agentspring. Open your browser and go to "http://localhost:8080/agentspring-face/". The model (with ./startMode.sh can be stopped, compiled and restarted, without restarting Agentspring, as long as the process is running that was started using ./startAgentSpring.sh)
+5. RUNNING: type "./startModel.sh" and press enter. Wait until the terminal shows the following line "WARN Default agentspring url http://localhost:8080/agentspring-face/", than open a new terminal (or new terminal tab using CTRL+SHIFT+T) and type "./startAgentSpring.sh" to start Agentspring. Open your browser and go to "http://localhost:8080/agentspring-face/". The model (with ./startMode.sh can be stopped, compiled and restarted, without restarting Agentspring, as long as the process is running that was started using ./startAgentSpring.sh)
 6. STOPPING: To stop any process in the terminal at any time press "CTRL+C"
 
 
