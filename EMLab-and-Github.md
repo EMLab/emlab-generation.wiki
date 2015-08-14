@@ -37,7 +37,7 @@ We suggest to run this command in the home folder, so that the emlab-generation,
 
 ### Adding new features
 * Create a new branch called feature/YOURFEATURE based on the EMLab/develop branch using the command `git checkout -b feature/YOURFEATURE` in the main EMLab folder. This creates a new branch and simultaneously checks it out.
-* Work in the new branch on your private repository until you have a working, tested version. 
+* Work in the new branch on your private repository until you have a working, tested version. You can commit changes by adding the changed files (`git add PATH/TO/FILE`) and committing them to your branch (`git commit -m "your commit message"`). For more details see http://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
 * To switch between branches use the command `git checkout BRANCH`, where BRANCH could be "develop" or "feature/YOURFEATURE".
 * Merge new changes from the EMLab/develop branch into your feature branch. Test again whether these changes are compatible.
 * Push the branch to your private repository, by checking the branch out (`git co feature/YOURFEATURE`) and pushing it to your personal repository `git push origin feature/YOURFEATURE`
