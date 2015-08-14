@@ -36,8 +36,9 @@ We suggest to run this command in the home folder, so that the emlab-generation,
 8. If you are running Linux adapt the bash script configurations file, by running `cp TEMPLATE_emlabConfig.cfg emlabConfig.cfg` in the shellscripts folder, and than adapting emlabConfig.cfg to your system.
 
 ### Adding new features
-* Create a new branch called feature/YOURFEATURE based on the EMLab/develop branch
+* Create a new branch called feature/YOURFEATURE based on the EMLab/develop branch using the command `git checkout -b feature/YOURFEATURE` in the main EMLab folder. This creates a new branch and simultaneously checks it out.
 * Work in the new branch on your private repository until you have a working, tested version. 
+* To switch between branches use the command `git checkout BRANCH`, where BRANCH could be "develop" or "feature/YOURFEATURE".
 * Merge new changes from the EMLab/develop branch into your feature branch. Test again whether these changes are compatible.
 * Push the branch to your private repository, by checking the branch out (`git co feature/YOURFEATURE`) and pushing it to your personal repository `git push origin feature/YOURFEATURE`
 * Place a pull request to the EMlab/develop branch using Github
