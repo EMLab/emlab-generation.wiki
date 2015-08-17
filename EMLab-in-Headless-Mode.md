@@ -10,6 +10,8 @@ There could be a configuration of the `localHeadlessSingle.sh` and `localHeadles
 
 `localHeadlessArray.sh` is run similarly with `localHeadlessSingle.sh YOURJOBNAME SCENARIONAME START END (QUERYFILE)`. START and END should be numbers and define the set of scenarios that are run, if these scenario files follow the naming start SCENARIONAME-START.xml to SCENARIONAME-END.xml (e.g. scenarioA-ToyModel-0.xml, scenarioA-ToyModel-1.xml, scenarioA-ToyModel-2.xml, ...).
 
+Note: The command to be executed is `sh localHeadlessSingle.sh JOBNAME SCENARIOFILE`, from the folder emlab-generation/shellScripts/headlessScripts. If you get the error, scriptConfigurations.cfg file not found, try executing the command in the following form: `./localHeadlessSingle.sh JOBNAME SCENARIOFILE`
+
 ## Running HPC on a TORQUE cluster
 The other scripts in the headless are folder are for running and maintaining jobs on a HPC (that uses TORQUE as a job manager, also see http://www.clusterresources.com/torquedocs21/). The most important of these scripts are `hpcArrayRun.sh JOBNAME SCENARIOFILE(incl. xml-ending) NUMBEROFRUNS WALLTIME` and `scenarioRuns.sh JOBNAME SCENARIO(excl. xml-ending) NUMBEROFRUNS START END PAUSE WALLTIME`. NUMBEROFRUNS defines the number of repetitions for each scenario file that is run, in case that the simulation itself contains stochastic elements, START and END define the range of numbers that should be iterated through (see paragraph above) and PAUSE defines the length of the pause between each NUMBEROFRUNS. It should be given in the format `60m`, for example. WALLTIME is the maximum time one job is allowed to take. It should be given in the format HH:MM:SS.
 
