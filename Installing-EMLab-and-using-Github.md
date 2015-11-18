@@ -108,10 +108,10 @@ In some cases you may require to add extrenal JAR files.
 
 1. Add the jar to the pom file in ~/emlab-generation/emlab-generation/pom.xml(remember to replace the #Instructions with the correct names)
 
-<dependency>
-<groupId>#InsertYourgroupID</groupId>
-<artifactId>#InsertYourArtifactID</artifactId>
-<version>#YourJARVersion</version>
-</dependency>
+> <dependency>
+> <groupId>#InsertYourgroupID</groupId>
+> <artifactId>#InsertYourArtifactID</artifactId>
+> <version>#YourJARVersion</version>
+> </dependency>
 
 2. run the following command in terminal : "mvn install:install-file -Dfile=/#locationtoJAR -DgroupId=#InsertYourgroupID -DartifactId=#InsertYourArtifactID -Dversion=#YourVersion -Dpackaging=jar" 
