@@ -108,6 +108,11 @@ In some cases you may require to add extrenal JAR files.
 
 1. Add the jar to the pom file in ~/emlab-generation/emlab-generation/pom.xml(remember to replace the #Instructions with the correct names)
 
+2. run the following command in terminal : "mvn install:install-file -Dfile=/#locationtoJAR -DgroupId=#InsertYourgroupID -DartifactId=#InsertYourArtifactID -Dversion=#YourVersion -Dpackaging=jar" 
+
+3. Add the following line to the shellscripts before running the model
+-Djava.library.path=/#pathToThe(.so)file
+
 <dependency>
 
 <groupId>#InsertYourgroupID</groupId>
@@ -118,7 +123,4 @@ In some cases you may require to add extrenal JAR files.
 
 </dependency>
 
-2. run the following command in terminal : "mvn install:install-file -Dfile=/#locationtoJAR -DgroupId=#InsertYourgroupID -DartifactId=#InsertYourArtifactID -Dversion=#YourVersion -Dpackaging=jar" 
 
-3. Add the following line to the shellscripts before running the model
--Djava.library.path=/#pathToThe(.so)file
